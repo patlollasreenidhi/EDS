@@ -1,4 +1,4 @@
-name = "Shashank"
+name = "sreenidhi"
 
 def greet(name):
     print("Hello", name)
